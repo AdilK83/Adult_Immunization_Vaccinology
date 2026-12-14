@@ -14,9 +14,6 @@ A single-file, zero-dependency clinical decision-support workbench for adult imm
 
 **[Open Adult Immunization & Vaccinology Bedside Studio](https://AdilK83.github.io/Adult_Immunization_Vaccinology/)**
 
-*(Replace `<your-username>` and `<your-repo>` with your GitHub handle and repository name. If you keep the versioned filename instead of renaming to `index.html`, append `adult_immunization_studio_v4.6.html` to the URL.)*
-
----
 
 ## Policy Overlays & Care Settings
 
@@ -52,14 +49,6 @@ A single-file, zero-dependency clinical decision-support workbench for adult imm
    * Vaccine trial biostatistics appraisal framework plus a searchable primary literature, PMID/DOI, and agency provenance ledger with direct in-app citation jumping.
 
 ---
-
-## Deploying on GitHub Pages
-
-1. Upload `adult_immunization_studio_v4.6.html` to your repository root (rename to `index.html` if you want the workbench to open directly at the root GitHub Pages URL, while archiving prior versions in a `versions/` folder).
-2. Go to **Settings → Pages → Build and deployment**, set **Source** to `Deploy from a branch`, select `main` and `/ (root)`, and click **Save**.
-
----
-
 ## Clinical Disclaimer
 
 This tool is intended as an educational and clinical decision-support reference for licensed healthcare professionals. Always verify final vaccine orders against local regulatory labeling, institutional protocols, and current national immunization circulars.
