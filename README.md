@@ -1,6 +1,6 @@
 # Adult Immunization & Vaccinology Bedside Studio
 
-[![Launch Live Workbench](https://img.shields.io/badge/Launch-Live_Workbench-0f172a?style=for-the-badge)](https://<your-username>.github.io/<your-repo>/)
+[![Launch Live Workbench](https://img.shields.io/badge/Launch-Live_Workbench-0f172a?style=for-the-badge)](https:/AdilK83.github.io/Adult_Immunization_Vaccinology/)
 ![Offline First](https://img.shields.io/badge/Execution-100%25_Local_Offline-047857?style=for-the-badge)
 ![Provenance](https://img.shields.io/badge/Evidence_Verified-2026--12--12-3730a3?style=for-the-badge)
 
@@ -12,7 +12,7 @@ A single-file, zero-dependency clinical decision-support workbench for adult imm
 
 ## Live Launch
 
-**[Open Adult Immunization & Vaccinology Bedside Studio v4.6](https://AdilK83.github.io/Adul_Immunization_Vaccinology/)**
+**[Open Adult Immunization & Vaccinology Bedside Studio](https://AdilK83.github.io/Adult_Immunization_Vaccinology/)**
 
 *(Replace `<your-username>` and `<your-repo>` with your GitHub handle and repository name. If you keep the versioned filename instead of renaming to `index.html`, append `adult_immunization_studio_v4.6.html` to the URL.)*
 
